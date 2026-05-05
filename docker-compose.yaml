@@ -13,10 +13,7 @@ services:
     container_name: postgres_db
 
   fastapi-app:
-    build: 
-      # # context: .. means root directory
-      context: ..
-      dockerfile: docker/Dockerfile
+    image: phyuhan/fastapi-app:latest
     ports:
       - 80:8000
     restart: unless-stopped
